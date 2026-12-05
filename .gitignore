@@ -1,0 +1,7 @@
+.lake/
+build/
+target/
+keys/
+node_modules/
+scratch/
+Proof/
